@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+chroma_db/
+data/
+checkpoints.db*
+*.log
+
+# Local IDE state; keep the shared startup configuration.
+.idea/*
+!.idea/runConfigurations/
+!.idea/runConfigurations/*.xml
+# Personal interview preparation notes.
+面试问答稿.md
+
